@@ -24,16 +24,6 @@ Manual review is slow and expensive.
 Dataset: Yelp Academic Dataset (Review subset)
 Source: https://www.yelp.com/dataset
 
-Used fields:
-
-Column	Description
-review_id	Review ID
-user_id	User ID
-business_id	Business ID
-stars	Rating (1–5)
-text	Review text
-date	Timestamp
-
 Dataset sample size used in this project: 10,000 reviews (filtered from full dataset for speed).
 The goal is to demonstrate how modern LLMs outperform classical NLP models on real-world, messy text data.
 
